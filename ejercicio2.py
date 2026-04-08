@@ -1,4 +1,4 @@
-#Ejercicio2: transformar la palabra correspondiente (1,2 o 3)
+#Ejercicio2: transformar la palabra correspondiente
 def transformartexto(palabra,transformar):
     if transformar==1:
         resultado=palabra.upper()
