@@ -11,7 +11,7 @@ def tranformar_lista(lista_palabras, opcion):
             return"opción no válida"
     return lista_nueva
 
-palabras=["hola", "mundo", "cielo", "majestuoso"]
+palabras=["Hola", "mundo", "Cielo", "majestuoso"]
 print(f"lista original: {palabras}")
 num=int(input("Elija una opción(1: Mayúscula, 2: Minúscula, 3: Capitalizar)"))
 resultado=tranformar_lista(palabras, num)
